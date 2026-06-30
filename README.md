@@ -1,5 +1,5 @@
 ## SIMDを用いたソフトウェア3Dレンダラ
-計算処理にSIMDを用いて計算処理を高速化したソフトウェア3Dレンダラ。
+SIMDを用いて計算処理を高速化したソフトウェア3Dレンダラ。
 
 ### 動作紹介
 ![動作紹介](https://github.com/user-attachments/assets/6ffe1b02-6b24-47ea-bce1-9c138a100ad5)
